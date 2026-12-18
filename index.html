@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Política de Privacidade do aplicativo UltraControl X.">
+  <title>Política de Privacidade — UltraControl X</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f5f7fb; --card: #fff; --text: #172033; --muted: #586174; --accent: #3157d5; --border: #dce1ec; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #10131a; --card: #181d27; --text: #edf1fa; --muted: #b1b9c9; --accent: #9db2ff; --border: #303848; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(860px, calc(100% - 32px)); margin: 32px auto; padding: clamp(24px, 5vw, 56px); background: var(--card); border: 1px solid var(--border); border-radius: 18px; box-shadow: 0 12px 36px rgb(0 0 0 / 8%); }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+    h2 { margin-top: 2rem; font-size: 1.35rem; line-height: 1.3; }
+    p, li { max-width: 75ch; }
+    .subtitle, .effective { color: var(--muted); }
+    .summary { margin: 28px 0; padding: 18px 20px; border-left: 4px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--card)); border-radius: 8px; }
+    a { color: var(--accent); }
+    code { overflow-wrap: anywhere; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: .95rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Política de Privacidade</h1>
+    <p class="subtitle"><strong>UltraControl X</strong> · pacote Android <code>com.controle.philips</code></p>
+    <p class="effective">Data de vigência: 18 de dezembro de 2026</p>
+  </header>
+
+  <p class="summary"><strong>Resumo:</strong> o desenvolvedor do UltraControl X não coleta, recebe, vende nem compartilha dados pessoais dos usuários. O app funciona principalmente no dispositivo e na rede local. Algumas funções iniciadas pelo usuário acessam fontes externas de Guia TV ou serviços de terceiros, conforme explicado abaixo.</p>
+
+  <h2>1. Quem é o responsável</h2>
+  <p>Esta política descreve o tratamento de dados pelo aplicativo UltraControl X, publicado por MarceloJay. Dúvidas sobre privacidade podem ser enviadas para <a href="mailto:jaytilangus@gmail.com">jaytilangus@gmail.com</a>.</p>
+
+  <h2>2. Dados que o desenvolvedor não coleta</h2>
+  <p>O desenvolvedor não opera servidor de coleta para o app e não recebe dados pessoais, dados de uso, comandos do controle, textos digitados, identificadores da TV ou informações de pareamento. O desenvolvedor também não vende nem compartilha esses dados e não usa cookies, ferramentas de análise, publicidade ou rastreadores no app ou nesta página.</p>
+
+  <h2>3. Dados armazenados localmente</h2>
+  <p>Para oferecer as funções solicitadas, o app pode manter no dispositivo:</p>
+  <ul>
+    <li>preferências de interface e de conexão automática;</li>
+    <li>favoritos de atalhos e canais do Guia TV, fonte selecionada, URL XMLTV personalizada e horário da última atualização;</li>
+    <li>cache da programação XMLTV baixada;</li>
+    <li>nome, fabricante, modelo, nome de serviço e endereço IP local da TV;</li>
+    <li>associação com a TV, incluindo a impressão digital do certificado da TV e uma impressão digital derivada da rede Wi‑Fi;</li>
+    <li>uma identidade criptográfica de pareamento, cuja chave privada é protegida pelo Android Keystore.</li>
+  </ul>
+  <p>A impressão digital da rede é um hash calculado a partir de identificadores da rede Wi‑Fi para reconhecer a rede associada. Esses registros são usados pelo próprio app para favoritos, reconexão e segurança do pareamento. O app não os envia ao desenvolvedor. Dependendo das configurações do Android e da conta do usuário, o sistema operacional pode incluir dados do app em seus próprios recursos de backup; esse tratamento é controlado pelo provedor do sistema e por suas configurações.</p>
+
+  <h2>4. Controle da TV na rede local</h2>
+  <p>A descoberta, o pareamento e os comandos Wi‑Fi são enviados diretamente entre o telefone e a TV na rede local. Isso pode incluir o código de pareamento, comandos, app-links de atalhos e texto que o usuário escolher digitar para um campo aberto na TV. O Bluetooth HID, quando disponível e escolhido, envia comandos diretamente para a TV pareada. O desenvolvedor não recebe esse tráfego.</p>
+
+  <h2>5. Guia TV e fontes XMLTV</h2>
+  <p>O Guia TV consulta, por HTTPS, a fonte padrão <a href="https://epg.pw/">epg.pw</a> ou uma URL XMLTV personalizada informada pelo usuário. Ao fazer essa consulta, o provedor da fonte, o provedor de hospedagem e os provedores de rede podem receber dados técnicos normais de uma conexão de internet, como endereço IP, data e hora, cabeçalhos de rede e informações necessárias para entregar o arquivo. O tratamento desses dados segue as práticas e políticas desses terceiros. O arquivo XMLTV é mantido em cache local para exibir a programação.</p>
+
+  <h2>6. Atalhos e serviços de terceiros</h2>
+  <p>Os atalhos podem solicitar que a TV abra Netflix, YouTube, Prime Video, Disney+, Max, Globoplay, Spotify ou Pluto TV por meio de app-links. Ao usar um atalho ou o serviço aberto, a TV e o respectivo serviço podem processar informações conforme as políticas próprias deles. O UltraControl X não controla esses serviços e o desenvolvedor não recebe os dados tratados por eles.</p>
+
+  <h2>7. Permissões</h2>
+  <ul>
+    <li><strong>Internet e estado da rede:</strong> conexão local com a TV e download do Guia TV.</li>
+    <li><strong>Wi‑Fi, dispositivos Wi‑Fi próximos e multicast:</strong> identificar a rede associada, descobrir a TV e permitir reconexão local. Em versões antigas do Android, o acesso à localização pode ser exigido pelo sistema para operações de Wi‑Fi; o app não usa essa permissão para rastrear localização.</li>
+    <li><strong>Bluetooth e dispositivos próximos:</strong> conectar e enviar comandos à TV por Bluetooth HID. O recurso é opcional.</li>
+  </ul>
+  <p>Essas permissões são usadas para conexão e para as funções descritas nesta política, não para coleta pelo desenvolvedor.</p>
+
+  <h2>8. Retenção e exclusão</h2>
+  <p>Preferências e associações ficam no dispositivo enquanto o app estiver instalado ou até que os dados do app sejam apagados. O cache do Guia TV pode ser removido automaticamente pelo Android. Para excluir os dados mantidos pelo app, use <strong>Configurações do Android → Apps → UltraControl X → Armazenamento → Limpar dados</strong> ou desinstale o app. Backups eventualmente mantidos pelo sistema Android seguem os controles e prazos do provedor da conta ou do sistema.</p>
+
+  <h2>9. Segurança</h2>
+  <p>O app usa conexão TLS no protocolo de controle e pareamento da TV, registra a impressão digital do certificado da TV para reconexões e protege a chave privada de pareamento com o Android Keystore. As fontes XMLTV padrão são acessadas por HTTPS. Nenhum método de transmissão ou armazenamento é infalível; o usuário deve manter o Android, a TV e a rede Wi‑Fi protegidos e atualizados.</p>
+
+  <h2>10. Crianças</h2>
+  <p>O UltraControl X não é direcionado especificamente a crianças e o desenvolvedor não coleta conscientemente dados pessoais de crianças. Como o app não mantém contas nem envia dados ao desenvolvedor, pedidos relacionados aos dados locais podem ser atendidos apagando os dados do app ou desinstalando-o. Serviços de terceiros abertos por atalhos aplicam suas próprias regras de idade e privacidade.</p>
+
+  <h2>11. Alterações desta política</h2>
+  <p>Esta política pode ser atualizada quando as funções do app, os requisitos legais ou as práticas de terceiros mudarem. A versão publicada nesta página indicará a nova data de vigência. Mudanças relevantes serão descritas de forma clara nesta página.</p>
+
+  <h2>12. Contato</h2>
+  <p>Para dúvidas ou solicitações sobre esta política, escreva para <a href="mailto:jaytilangus@gmail.com">jaytilangus@gmail.com</a>.</p>
+
+  <footer>UltraControl X · Política de Privacidade · Última atualização: 18 de dezembro de 2026</footer>
+</main>
+</body>
+</html>
