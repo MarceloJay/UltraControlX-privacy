@@ -27,10 +27,10 @@
   <header>
     <h1>Política de Privacidade</h1>
     <p class="subtitle"><strong>UltraControl X</strong> · pacote Android <code>com.controle.philips</code></p>
-    <p class="effective">Data de vigência: 18 de dezembro de 2026</p>
+    <p class="effective">Data de vigência: 19 de dezembro de 2026</p>
   </header>
 
-  <p class="summary"><strong>Resumo:</strong> o desenvolvedor do UltraControl X não coleta, recebe, vende nem compartilha dados pessoais dos usuários. O app funciona principalmente no dispositivo e na rede local. Algumas funções iniciadas pelo usuário acessam fontes externas de Guia TV ou serviços de terceiros, conforme explicado abaixo.</p>
+  <p class="summary"><strong>Resumo:</strong> o desenvolvedor do UltraControl X não coleta, recebe, vende nem compartilha dados pessoais dos usuários. O app não usa backend próprio, analytics, publicidade ou rastreadores. O teste gratuito de 48 horas, a licença e as preferências ficam no dispositivo. A compra única é processada pela Google Play.</p>
 
   <h2>1. Quem é o responsável</h2>
   <p>Esta política descreve o tratamento de dados pelo aplicativo UltraControl X, publicado por MarceloJay. Dúvidas sobre privacidade podem ser enviadas para <a href="mailto:jaytilangus@gmail.com">jaytilangus@gmail.com</a>.</p>
@@ -41,48 +41,54 @@
   <h2>3. Dados armazenados localmente</h2>
   <p>Para oferecer as funções solicitadas, o app pode manter no dispositivo:</p>
   <ul>
-    <li>preferências de interface e de conexão automática;</li>
-    <li>favoritos de atalhos e canais do Guia TV, fonte selecionada, URL XMLTV personalizada e horário da última atualização;</li>
-    <li>cache da programação XMLTV baixada;</li>
+    <li>preferências de interface, conexão automática e ordem dos atalhos de Apps;</li>
+    <li>região escolhida manualmente para o Guia TV e cache da lista oficial de municípios do IBGE;</li>
+    <li>início e tempo restante do teste gratuito local de 48 horas e um indicador local de acesso confirmado;</li>
     <li>nome, fabricante, modelo, nome de serviço e endereço IP local da TV;</li>
     <li>associação com a TV, incluindo a impressão digital do certificado da TV e uma impressão digital derivada da rede Wi‑Fi;</li>
     <li>uma identidade criptográfica de pareamento, cuja chave privada é protegida pelo Android Keystore.</li>
   </ul>
-  <p>A impressão digital da rede é um hash calculado a partir de identificadores da rede Wi‑Fi para reconhecer a rede associada. Esses registros são usados pelo próprio app para favoritos, reconexão e segurança do pareamento. O app não os envia ao desenvolvedor. Dependendo das configurações do Android e da conta do usuário, o sistema operacional pode incluir dados do app em seus próprios recursos de backup; esse tratamento é controlado pelo provedor do sistema e por suas configurações.</p>
+  <p>A impressão digital da rede é um hash calculado a partir de identificadores da rede Wi‑Fi para reconhecer a rede associada. Esses registros são usados pelo próprio app para preferências, reconexão, licenciamento local e segurança do pareamento. O app não os envia ao desenvolvedor. Dependendo das configurações do Android e da conta do usuário, o sistema operacional pode incluir dados do app em seus próprios recursos de backup; esse tratamento é controlado pelo provedor do sistema e por suas configurações.</p>
 
   <h2>4. Controle da TV na rede local</h2>
   <p>A descoberta, o pareamento e os comandos Wi‑Fi são enviados diretamente entre o telefone e a TV na rede local. Isso pode incluir o código de pareamento, comandos, app-links de atalhos e texto que o usuário escolher digitar para um campo aberto na TV. O Bluetooth HID, quando disponível e escolhido, envia comandos diretamente para a TV pareada. O desenvolvedor não recebe esse tráfego.</p>
 
-  <h2>5. Guia TV e fontes XMLTV</h2>
-  <p>O Guia TV consulta, por HTTPS, a fonte padrão <a href="https://epg.pw/">epg.pw</a> ou uma URL XMLTV personalizada informada pelo usuário. Ao fazer essa consulta, o provedor da fonte, o provedor de hospedagem e os provedores de rede podem receber dados técnicos normais de uma conexão de internet, como endereço IP, data e hora, cabeçalhos de rede e informações necessárias para entregar o arquivo. O tratamento desses dados segue as práticas e políticas desses terceiros. O arquivo XMLTV é mantido em cache local para exibir a programação.</p>
+  <h2>5. Guia TV e páginas oficiais</h2>
+  <p>O Guia TV não baixa, armazena nem processa dados EPG ou XMLTV. Ele apresenta um diretório de emissoras e, quando o usuário escolhe ver a programação, abre dentro do app somente uma página HTTPS oficial previamente cadastrada para aquela emissora. A WebView restringe a navegação principal ao host oficial específico do card.</p>
+  <p>Para a seleção manual de região, o app consulta diretamente a API oficial de Localidades do IBGE e mantém no dispositivo a última lista válida de municípios por UF. O IBGE, as emissoras, seus provedores de hospedagem e os provedores de rede podem receber os dados técnicos normais de uma conexão de internet, como endereço IP, data, hora e cabeçalhos necessários para entregar a página. Esses terceiros aplicam suas próprias políticas.</p>
 
-  <h2>6. Atalhos e serviços de terceiros</h2>
-  <p>Os atalhos podem solicitar que a TV abra Netflix, YouTube, Prime Video, Disney+, Max, Globoplay, Spotify ou Pluto TV por meio de app-links. Ao usar um atalho ou o serviço aberto, a TV e o respectivo serviço podem processar informações conforme as políticas próprias deles. O UltraControl X não controla esses serviços e o desenvolvedor não recebe os dados tratados por eles.</p>
+  <h2>6. Compra única pela Google Play</h2>
+  <p>O app oferece um teste gratuito local de 48 horas. Depois do teste, o acesso requer uma compra única não consumível processada pela Google Play. O preço e o processamento do pagamento são fornecidos pela Google Play. O desenvolvedor não recebe dados de pagamento. A Google pode tratar dados conforme sua <a href="https://policies.google.com/privacy">Política de Privacidade</a>.</p>
+  <p>O app consulta a Google Play para confirmar ou restaurar a compra e mantém localmente apenas o estado necessário para o acesso. Não há conta de usuário nem backend próprio para licenciamento. Por isso, limpar os dados do app ou reinstalá-lo pode reiniciar o teste local de 48 horas; uma compra confirmada pode ser restaurada pela Google Play com a conta usada na loja.</p>
 
-  <h2>7. Permissões</h2>
+  <h2>7. Atalhos e serviços de terceiros</h2>
+  <p>Os atalhos podem solicitar que a TV abra serviços instalados, como Netflix, YouTube, Prime Video, Disney+, Max, Globoplay, Spotify ou Pluto TV. Ao usar um atalho ou o serviço aberto, a TV e o respectivo serviço podem processar informações conforme as políticas próprias deles. O UltraControl X não controla esses serviços e o desenvolvedor não recebe os dados tratados por eles.</p>
+
+  <h2>8. Permissões</h2>
   <ul>
-    <li><strong>Internet e estado da rede:</strong> conexão local com a TV e download do Guia TV.</li>
+    <li><strong>Internet e estado da rede:</strong> conexão local com a TV, consulta de municípios ao IBGE, abertura de páginas oficiais do Guia TV e comunicação com a Google Play.</li>
     <li><strong>Wi‑Fi, dispositivos Wi‑Fi próximos e multicast:</strong> identificar a rede associada, descobrir a TV e permitir reconexão local. Em versões antigas do Android, o acesso à localização pode ser exigido pelo sistema para operações de Wi‑Fi; o app não usa essa permissão para rastrear localização.</li>
     <li><strong>Bluetooth e dispositivos próximos:</strong> conectar e enviar comandos à TV por Bluetooth HID. O recurso é opcional.</li>
+    <li><strong>Faturamento da Google Play:</strong> consultar, iniciar, confirmar e restaurar a compra única.</li>
   </ul>
   <p>Essas permissões são usadas para conexão e para as funções descritas nesta política, não para coleta pelo desenvolvedor.</p>
 
-  <h2>8. Retenção e exclusão</h2>
-  <p>Preferências e associações ficam no dispositivo enquanto o app estiver instalado ou até que os dados do app sejam apagados. O cache do Guia TV pode ser removido automaticamente pelo Android. Para excluir os dados mantidos pelo app, use <strong>Configurações do Android → Apps → UltraControl X → Armazenamento → Limpar dados</strong> ou desinstale o app. Backups eventualmente mantidos pelo sistema Android seguem os controles e prazos do provedor da conta ou do sistema.</p>
+  <h2>9. Retenção e exclusão</h2>
+  <p>Preferências, associações, região, ordem dos atalhos, teste e estado local de acesso ficam no dispositivo enquanto o app estiver instalado ou até que os dados do app sejam apagados. Para excluir os dados mantidos pelo app, use <strong>Configurações do Android → Apps → UltraControl X → Armazenamento → Limpar dados</strong> ou desinstale o app. Limpar os dados ou reinstalar pode reiniciar o teste local de 48 horas. Backups eventualmente mantidos pelo sistema Android seguem os controles e prazos do provedor da conta ou do sistema.</p>
 
-  <h2>9. Segurança</h2>
-  <p>O app usa conexão TLS no protocolo de controle e pareamento da TV, registra a impressão digital do certificado da TV para reconexões e protege a chave privada de pareamento com o Android Keystore. As fontes XMLTV padrão são acessadas por HTTPS. Nenhum método de transmissão ou armazenamento é infalível; o usuário deve manter o Android, a TV e a rede Wi‑Fi protegidos e atualizados.</p>
+  <h2>10. Segurança</h2>
+  <p>O app usa conexão TLS no protocolo de controle e pareamento da TV, registra a impressão digital do certificado da TV para reconexões e protege a chave privada de pareamento com o Android Keystore. Páginas externas do Guia TV são abertas por HTTPS com restrição ao host oficial cadastrado. Nenhum método de transmissão ou armazenamento é infalível; o usuário deve manter o Android, a TV e a rede Wi‑Fi protegidos e atualizados.</p>
 
-  <h2>10. Crianças</h2>
+  <h2>11. Crianças</h2>
   <p>O UltraControl X não é direcionado especificamente a crianças e o desenvolvedor não coleta conscientemente dados pessoais de crianças. Como o app não mantém contas nem envia dados ao desenvolvedor, pedidos relacionados aos dados locais podem ser atendidos apagando os dados do app ou desinstalando-o. Serviços de terceiros abertos por atalhos aplicam suas próprias regras de idade e privacidade.</p>
 
-  <h2>11. Alterações desta política</h2>
+  <h2>12. Alterações desta política</h2>
   <p>Esta política pode ser atualizada quando as funções do app, os requisitos legais ou as práticas de terceiros mudarem. A versão publicada nesta página indicará a nova data de vigência. Mudanças relevantes serão descritas de forma clara nesta página.</p>
 
-  <h2>12. Contato</h2>
+  <h2>13. Contato</h2>
   <p>Para dúvidas ou solicitações sobre esta política, escreva para <a href="mailto:jaytilangus@gmail.com">jaytilangus@gmail.com</a>.</p>
 
-  <footer>UltraControl X · Política de Privacidade · Última atualização: 18 de dezembro de 2026</footer>
+  <footer>UltraControl X · Política de Privacidade · Última atualização: 19 de dezembro de 2026</footer>
 </main>
 </body>
 </html>
